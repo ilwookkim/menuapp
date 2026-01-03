@@ -1,0 +1,9 @@
+cooking_method,yield_factor,source
+raw,1.0,sample
+boil,0.9,sample
+steam,0.95,sample
+bake,0.85,sample
+fry,0.8,sample
+grill,0.82,sample
+microwave,0.9,sample
+stew,0.78,sample

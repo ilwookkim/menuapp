@@ -1,0 +1,34 @@
+{
+  "recipes": [
+    {
+      "recipe_name": "Recipe 001",
+      "cooking_method": "stir_fry",
+      "serving_size": 1,
+      "instructions": [
+        {
+          "instructions_id": "1",
+          "method": "재료를 썬다."
+        },
+        {
+          "instructions_id": "2",
+          "method": "재료를 물에 넣고 끓인다."
+        }
+      ]
+    },
+    {
+      "recipe_name": "Recipe 002",
+      "cooking_method": "boil",
+      "serving_size": 1,
+      "instructions": [
+        {
+          "instructions_id": "1",
+          "method": "재료를 썬다."
+        },
+        {
+          "instructions_id": "2",
+          "method": "재료를 기름에 넣고 튀긴다."
+        }
+      ]
+    }
+  ]
+}
